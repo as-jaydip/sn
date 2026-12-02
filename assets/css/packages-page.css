@@ -398,3 +398,66 @@
 .sn-plans-wrapper .sn-page-inline-4 { background: #FFFFFF !important; color: #3621D0 !important; width: auto !important; display: inline-flex !important; }
 
 .sn-faq-question { width: 100%; border: 0; background: transparent; font-family: inherit; text-align: left; }
+
+/* Glassmorphism refresh */
+.sn-plans-wrapper {
+  background:
+    radial-gradient(ellipse at 12% 10%, rgba(186,170,255,.25), transparent 34rem),
+    radial-gradient(ellipse at 90% 55%, rgba(124,159,255,.16), transparent 34rem),
+    #f7f7fc !important;
+}
+.sn-plans-hero {
+  background:
+    radial-gradient(ellipse at 80% 0%, rgba(153,137,255,.22), transparent 44%),
+    linear-gradient(180deg, rgba(244,242,255,.72), transparent);
+}
+.sn-plan-card, .sn-faq-item {
+  background: rgba(255,255,255,.7);
+  border-color: rgba(255,255,255,.94);
+  box-shadow: 0 18px 46px rgba(49,42,110,.1), inset 0 1px rgba(255,255,255,.92);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+.sn-plan-card:hover {
+  border-color: rgba(108,86,227,.38);
+  box-shadow: 0 24px 58px rgba(49,42,110,.15);
+}
+.sn-plan-card.featured {
+  background: linear-gradient(145deg, rgba(255,255,255,.88), rgba(239,236,255,.76));
+  border-color: rgba(105,83,230,.46);
+  box-shadow: 0 24px 58px rgba(80,54,247,.17), inset 0 1px rgba(255,255,255,.94);
+}
+.sn-dm-box {
+  background: rgba(235,231,255,.72);
+  border-color: rgba(105,83,230,.48);
+}
+.sn-feature-icon {
+  background: rgba(232,228,255,.88);
+}
+.sn-faq-section {
+  background: rgba(238,237,249,.42);
+  border-color: rgba(111,102,171,.12);
+}
+.sn-faq-item.active {
+  border-color: rgba(105,83,230,.52);
+}
+.sn-cta-card {
+  background:
+    radial-gradient(ellipse at 82% 0%, rgba(180,164,255,.28), transparent 42%),
+    linear-gradient(125deg, #24204f, #4a3aa7);
+  border: 1px solid rgba(255,255,255,.22);
+  box-shadow: 0 26px 64px rgba(48,39,125,.2), inset 0 1px rgba(255,255,255,.2);
+}
+.sn-plans-wrapper .sn-page-inline-4 {
+  background: rgba(255,255,255,.76) !important;
+  border: 1px solid rgba(255,255,255,.92);
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(49,42,110,.08);
+}
+
+@media (max-width: 600px) {
+  .sn-container { padding-right: 18px; padding-left: 18px; }
+  .sn-plan-card { padding: 30px 24px; border-radius: 20px; }
+  .sn-faq-container { margin-top: 34px; }
+  .sn-faq-question { gap: 14px; }
+}

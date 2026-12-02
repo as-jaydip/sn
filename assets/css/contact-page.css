@@ -289,3 +289,39 @@
 .sn-contact-wrapper .sn-page-inline-1 { max-width: 640px !important; }
 
 .sn-form-status { min-height: 1.5em; margin: 12px 0 0; color: #3621d0; font-size: 14px; }
+
+/* Glassmorphism refresh */
+.sn-contact-wrapper {
+  background:
+    radial-gradient(ellipse at 12% 8%, rgba(186,170,255,.24), transparent 34rem),
+    radial-gradient(ellipse at 92% 52%, rgba(124,159,255,.15), transparent 34rem),
+    #f7f7fc;
+}
+.sn-contact-hero {
+  background:
+    radial-gradient(ellipse at 78% 0%, rgba(153,137,255,.18), transparent 44%),
+    transparent;
+}
+.sn-info-card-light, .sn-form-card {
+  background: rgba(255,255,255,.72);
+  border-color: rgba(255,255,255,.94);
+  box-shadow: 0 20px 52px rgba(49,42,110,.1), inset 0 1px rgba(255,255,255,.94);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+.sn-method-icon {
+  background: rgba(234,230,255,.8);
+  border-color: rgba(112,91,224,.15);
+}
+.sn-input, .sn-select, .sn-textarea {
+  background: rgba(255,255,255,.8);
+  border-color: rgba(102,95,151,.22);
+  border-radius: 12px;
+}
+.sn-submit-btn { border-radius: 12px; }
+
+@media (max-width: 600px) {
+  .sn-container { padding-right: 18px; padding-left: 18px; }
+  .sn-info-card-light, .sn-form-card { padding: 26px 22px; border-radius: 20px; }
+  .sn-contact-method { gap: 12px; }
+}

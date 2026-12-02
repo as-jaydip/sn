@@ -399,3 +399,62 @@
 .sn-about-wrapper .sn-page-inline-12 { margin: 0 auto 16px auto !important; }
 .sn-about-wrapper .sn-page-inline-13 { text-align: center !important; max-width: 600px !important; margin: 0 auto !important; }
 .sn-about-wrapper .sn-page-inline-14 { margin: 0 auto 16px auto !important; }
+
+/* Glassmorphism refresh */
+.sn-about-wrapper {
+  background:
+    radial-gradient(ellipse at 12% 10%, rgba(186,170,255,.24), transparent 34rem),
+    radial-gradient(ellipse at 92% 48%, rgba(124,159,255,.14), transparent 34rem),
+    #f7f7fc !important;
+}
+.sn-about-hero {
+  background: radial-gradient(ellipse at 80% 8%, rgba(153,137,255,.2), transparent 45%);
+}
+.sn-hero-card-dark {
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(114,91,238,.36), transparent 50%),
+    linear-gradient(135deg, rgba(35,31,76,.94), rgba(26,28,54,.88));
+  border: 1px solid rgba(255,255,255,.2);
+  box-shadow: 0 26px 65px rgba(35,30,94,.22), inset 0 1px rgba(255,255,255,.18);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+.sn-story-section, .sn-capabilities-section {
+  background: rgba(238,237,249,.42);
+  border-color: rgba(111,102,171,.12);
+}
+.sn-story-box, .sn-process-card, .sn-bento-card {
+  background: rgba(255,255,255,.7);
+  border-color: rgba(255,255,255,.92);
+  box-shadow: 0 16px 42px rgba(49,42,110,.08), inset 0 1px rgba(255,255,255,.9);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+.sn-story-box:hover, .sn-process-card:hover {
+  box-shadow: 0 22px 52px rgba(49,42,110,.14);
+}
+.sn-icon-badge {
+  background: rgba(234,230,255,.82);
+  border: 1px solid rgba(112,91,224,.14);
+}
+.sn-bento-card.highlight {
+  background: linear-gradient(135deg, rgba(81,61,190,.96), rgba(48,37,131,.96));
+  border-color: rgba(255,255,255,.46);
+}
+.sn-cta-card {
+  background:
+    radial-gradient(ellipse at 85% 0%, rgba(184,169,255,.28), transparent 42%),
+    linear-gradient(125deg, #24204f, #4a3aa7);
+  border: 1px solid rgba(255,255,255,.2);
+  box-shadow: 0 26px 64px rgba(48,39,125,.22), inset 0 1px rgba(255,255,255,.2);
+}
+.sn-about-wrapper .sn-page-inline-4,
+.sn-about-wrapper .sn-page-inline-11,
+.sn-about-wrapper .sn-page-inline-13 { color: #555773; }
+
+@media (max-width: 600px) {
+  .sn-container { padding-right: 18px; padding-left: 18px; }
+  .sn-hero-card-dark { padding: 26px 22px; border-radius: 20px; }
+  .sn-story-box, .sn-process-card, .sn-bento-card { padding: 26px 22px; }
+  .sn-metric-val { font-size: 26px; }
+}
