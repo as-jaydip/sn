@@ -209,6 +209,35 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   border-radius: 0 10px 10px 0;
   font-size: 14px;
 }
+.payment-details-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(220px, .55fr);
+  gap: 18px;
+  margin: 24px 0 32px;
+}
+.payment-details-card, .payment-qr-card {
+  background: rgba(255, 255, 255, .82);
+  border: 1px solid rgba(111, 102, 171, .16);
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(44, 38, 101, .07);
+}
+.payment-details-card { padding: 22px; }
+.payment-details-card h3 { margin: 0 0 15px; }
+.payment-info-list { display: grid; gap: 10px; margin: 0; }
+.payment-info-list div {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 12px;
+  padding: 10px 12px;
+  background: rgba(240, 238, 255, .72);
+  border-radius: 9px;
+}
+.payment-info-list dt { color: #68677f; font-size: 12px; font-weight: 700; }
+.payment-info-list dd { margin: 0; color: #252044; font-size: 14px; font-weight: 800; overflow-wrap: anywhere; }
+.payment-info-list dd a { color: #5036f7; }
+.payment-qr-card { display: flex; align-items: center; justify-content: center; flex-direction: column; padding: 14px; }
+.payment-qr-card img { display: block; width: 100%; max-width: 260px; height: auto; border-radius: 10px; }
+.payment-qr-card p { margin: 7px 0 0; color: #252044; font-size: 12px; font-weight: 800; text-align: center; }
 .placeholder { color: #475467; background: #f7f8fc; border: 1px dashed #c7c5e8; border-radius: 8px; padding: 12px 15px; }
 .data-table { width: 100%; margin: 22px 0; border-collapse: collapse; }
 .data-table th, .data-table td { padding: 13px 15px; text-align: left; vertical-align: top; border: 1px solid var(--line); font-size: 14px; }
@@ -265,6 +294,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .cta-band { align-items: flex-start; flex-direction: column; padding: 30px; }
   .page-hero { padding: 49px 0 46px; }
   .page-content { padding: 43px 0 66px; }
+  .payment-details-grid { grid-template-columns: 1fr; }
+  .payment-qr-card { max-width: 320px; width: 100%; margin: 0 auto; }
   .package-grid { grid-template-columns: 1fr 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
 }
@@ -285,6 +316,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .visual-orbit { width: 230px; height: 230px; }
   .visual-pill { padding: 8px 10px; font-size: 9px; }
   .cta-band { padding: 25px 22px; }
+  .payment-details-card { padding: 16px; }
+  .payment-info-list div { grid-template-columns: 1fr; gap: 3px; }
   .data-table { display: block; overflow-x: auto; white-space: nowrap; }
   .form-grid { grid-template-columns: 1fr; }
   .form-field.full { grid-column: auto; }
@@ -388,6 +421,16 @@ body {
 }
 .data-table th { background: rgba(237, 235, 250, .85); }
 .data-table th, .data-table td { border-color: rgba(111, 102, 171, .16); }
+.document-viewer {
+  display: block;
+  width: 100%;
+  height: min(78vh, 960px);
+  min-height: 480px;
+  margin: 20px 0 34px;
+  background: #fff;
+  border: 1px solid rgba(111, 102, 171, .2);
+  border-radius: 14px;
+}
 
 @media (max-width: 1080px) {
   .primary-nav {
@@ -404,4 +447,5 @@ body {
   .content-inner { border-radius: 18px; }
   .content-inner h2 { font-size: 21px; }
   .data-table { max-width: 100%; }
+  .document-viewer { height: 72vh; min-height: 400px; }
 }
